@@ -1,0 +1,3 @@
+/home/danid/IV/PAOO/tema3/build/CMakeFiles/threading_app.dir
+/home/danid/IV/PAOO/tema3/build/CMakeFiles/edit_cache.dir
+/home/danid/IV/PAOO/tema3/build/CMakeFiles/rebuild_cache.dir

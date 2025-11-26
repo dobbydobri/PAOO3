@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -pedantic CMakeFiles/threading_app.dir/src/Logger.cpp.o CMakeFiles/threading_app.dir/src/DatabaseCache.cpp.o CMakeFiles/threading_app.dir/src/FileProcessor.cpp.o CMakeFiles/threading_app.dir/src/main.cpp.o -o /home/danid/IV/PAOO/tema3/threading_app 
