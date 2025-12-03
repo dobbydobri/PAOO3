@@ -1,0 +1,2003 @@
+BANK TRANSACTION LOG - WITH MUTEX PROTECTION
+All operations are thread-safe!
+
+----------------------------------------
+Transaction ID: 1000
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $72.16
+Balance Before: $10000.00
+Balance After: $9927.84
+Timestamp: 2025-12-03 10:43:59.573
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1001
+ATM ID: 1
+Type: DEPOSIT
+Amount: $266.63
+Balance Before: $9927.84
+Balance After: $10194.47
+Timestamp: 2025-12-03 10:43:59.573
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1003
+ATM ID: 4
+Type: DEPOSIT
+Amount: $417.31
+Balance Before: $10629.96
+Balance After: $11047.27
+Timestamp: 2025-12-03 10:43:59.573
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1002
+ATM ID: 3
+Type: DEPOSIT
+Amount: $435.49
+Balance Before: $10194.47
+Balance After: $10629.96
+Timestamp: 2025-12-03 10:43:59.573
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1004
+ATM ID: 1
+Type: DEPOSIT
+Amount: $310.24
+Balance Before: $11047.27
+Balance After: $11357.51
+Timestamp: 2025-12-03 10:43:59.583
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1005
+ATM ID: 2
+Type: DEPOSIT
+Amount: $319.59
+Balance Before: $11357.51
+Balance After: $11677.10
+Timestamp: 2025-12-03 10:43:59.583
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1006
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $258.79
+Balance Before: $11677.10
+Balance After: $11418.31
+Timestamp: 2025-12-03 10:43:59.583
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1007
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $56.92
+Balance Before: $11418.31
+Balance After: $11361.39
+Timestamp: 2025-12-03 10:43:59.583
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1008
+ATM ID: 1
+Type: DEPOSIT
+Amount: $249.61
+Balance Before: $11361.39
+Balance After: $11611.00
+Timestamp: 2025-12-03 10:43:59.593
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1009
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $277.13
+Balance Before: $11611.00
+Balance After: $11333.87
+Timestamp: 2025-12-03 10:43:59.593
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1010
+ATM ID: 2
+Type: DEPOSIT
+Amount: $153.61
+Balance Before: $11333.87
+Balance After: $11487.48
+Timestamp: 2025-12-03 10:43:59.593
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1011
+ATM ID: 4
+Type: DEPOSIT
+Amount: $467.32
+Balance Before: $11487.48
+Balance After: $11954.80
+Timestamp: 2025-12-03 10:43:59.593
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1012
+ATM ID: 3
+Type: DEPOSIT
+Amount: $208.79
+Balance Before: $11954.80
+Balance After: $12163.59
+Timestamp: 2025-12-03 10:43:59.604
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1013
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $112.35
+Balance Before: $12163.59
+Balance After: $12051.24
+Timestamp: 2025-12-03 10:43:59.604
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1014
+ATM ID: 2
+Type: DEPOSIT
+Amount: $359.14
+Balance Before: $12051.24
+Balance After: $12410.38
+Timestamp: 2025-12-03 10:43:59.604
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1015
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $482.91
+Balance Before: $12410.38
+Balance After: $11927.47
+Timestamp: 2025-12-03 10:43:59.604
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1016
+ATM ID: 3
+Type: DEPOSIT
+Amount: $225.08
+Balance Before: $11927.47
+Balance After: $12152.55
+Timestamp: 2025-12-03 10:43:59.615
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1018
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $379.30
+Balance Before: $12389.16
+Balance After: $12009.86
+Timestamp: 2025-12-03 10:43:59.615
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1017
+ATM ID: 2
+Type: DEPOSIT
+Amount: $236.61
+Balance Before: $12152.55
+Balance After: $12389.16
+Timestamp: 2025-12-03 10:43:59.615
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1019
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $403.48
+Balance Before: $12009.86
+Balance After: $11606.38
+Timestamp: 2025-12-03 10:43:59.615
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1020
+ATM ID: 3
+Type: DEPOSIT
+Amount: $403.04
+Balance Before: $11606.38
+Balance After: $12009.42
+Timestamp: 2025-12-03 10:43:59.625
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1021
+ATM ID: 1
+Type: DEPOSIT
+Amount: $340.40
+Balance Before: $12009.42
+Balance After: $12349.82
+Timestamp: 2025-12-03 10:43:59.625
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1022
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $289.44
+Balance Before: $12349.82
+Balance After: $12060.38
+Timestamp: 2025-12-03 10:43:59.625
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1023
+ATM ID: 4
+Type: DEPOSIT
+Amount: $184.10
+Balance Before: $12060.38
+Balance After: $12244.48
+Timestamp: 2025-12-03 10:43:59.626
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1024
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $272.37
+Balance Before: $12244.48
+Balance After: $11972.11
+Timestamp: 2025-12-03 10:43:59.636
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1025
+ATM ID: 1
+Type: DEPOSIT
+Amount: $277.89
+Balance Before: $11972.11
+Balance After: $12250.00
+Timestamp: 2025-12-03 10:43:59.636
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1026
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $138.49
+Balance Before: $12250.00
+Balance After: $12111.51
+Timestamp: 2025-12-03 10:43:59.636
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1027
+ATM ID: 4
+Type: DEPOSIT
+Amount: $342.96
+Balance Before: $12111.51
+Balance After: $12454.47
+Timestamp: 2025-12-03 10:43:59.636
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1028
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $130.05
+Balance Before: $12454.47
+Balance After: $12324.42
+Timestamp: 2025-12-03 10:43:59.647
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1030
+ATM ID: 2
+Type: DEPOSIT
+Amount: $286.84
+Balance Before: $12731.75
+Balance After: $13018.59
+Timestamp: 2025-12-03 10:43:59.647
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1029
+ATM ID: 1
+Type: DEPOSIT
+Amount: $407.33
+Balance Before: $12324.42
+Balance After: $12731.75
+Timestamp: 2025-12-03 10:43:59.647
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1031
+ATM ID: 4
+Type: DEPOSIT
+Amount: $84.81
+Balance Before: $13018.59
+Balance After: $13103.40
+Timestamp: 2025-12-03 10:43:59.647
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1032
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $165.92
+Balance Before: $13103.40
+Balance After: $12937.48
+Timestamp: 2025-12-03 10:43:59.657
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1033
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $467.15
+Balance Before: $12937.48
+Balance After: $12470.33
+Timestamp: 2025-12-03 10:43:59.658
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1034
+ATM ID: 2
+Type: DEPOSIT
+Amount: $280.75
+Balance Before: $12470.33
+Balance After: $12751.08
+Timestamp: 2025-12-03 10:43:59.658
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1035
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $403.78
+Balance Before: $12751.08
+Balance After: $12347.30
+Timestamp: 2025-12-03 10:43:59.658
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1036
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $313.95
+Balance Before: $12347.30
+Balance After: $12033.35
+Timestamp: 2025-12-03 10:43:59.668
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1037
+ATM ID: 1
+Type: DEPOSIT
+Amount: $108.18
+Balance Before: $12033.35
+Balance After: $12141.53
+Timestamp: 2025-12-03 10:43:59.668
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1038
+ATM ID: 2
+Type: DEPOSIT
+Amount: $402.67
+Balance Before: $12141.53
+Balance After: $12544.20
+Timestamp: 2025-12-03 10:43:59.668
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1039
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $303.48
+Balance Before: $12544.20
+Balance After: $12240.72
+Timestamp: 2025-12-03 10:43:59.669
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1040
+ATM ID: 3
+Type: DEPOSIT
+Amount: $489.84
+Balance Before: $12240.72
+Balance After: $12730.56
+Timestamp: 2025-12-03 10:43:59.679
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1041
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $139.61
+Balance Before: $12730.56
+Balance After: $12590.95
+Timestamp: 2025-12-03 10:43:59.679
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1042
+ATM ID: 2
+Type: DEPOSIT
+Amount: $494.79
+Balance Before: $12590.95
+Balance After: $13085.74
+Timestamp: 2025-12-03 10:43:59.679
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1043
+ATM ID: 4
+Type: DEPOSIT
+Amount: $80.79
+Balance Before: $13085.74
+Balance After: $13166.53
+Timestamp: 2025-12-03 10:43:59.680
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1044
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $424.47
+Balance Before: $13166.53
+Balance After: $12742.06
+Timestamp: 2025-12-03 10:43:59.689
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1046
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $374.76
+Balance Before: $12414.89
+Balance After: $12040.13
+Timestamp: 2025-12-03 10:43:59.690
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1045
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $327.17
+Balance Before: $12742.06
+Balance After: $12414.89
+Timestamp: 2025-12-03 10:43:59.690
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1047
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $415.46
+Balance Before: $12040.13
+Balance After: $11624.67
+Timestamp: 2025-12-03 10:43:59.691
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1048
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $268.30
+Balance Before: $11624.67
+Balance After: $11356.37
+Timestamp: 2025-12-03 10:43:59.700
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1049
+ATM ID: 3
+Type: DEPOSIT
+Amount: $223.30
+Balance Before: $11356.37
+Balance After: $11579.67
+Timestamp: 2025-12-03 10:43:59.700
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1050
+ATM ID: 1
+Type: DEPOSIT
+Amount: $70.04
+Balance Before: $11579.67
+Balance After: $11649.71
+Timestamp: 2025-12-03 10:43:59.700
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1051
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $455.59
+Balance Before: $11649.71
+Balance After: $11194.12
+Timestamp: 2025-12-03 10:43:59.701
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1052
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $408.05
+Balance Before: $11194.12
+Balance After: $10786.07
+Timestamp: 2025-12-03 10:43:59.711
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1053
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $404.69
+Balance Before: $10786.07
+Balance After: $10381.38
+Timestamp: 2025-12-03 10:43:59.711
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1055
+ATM ID: 4
+Type: DEPOSIT
+Amount: $97.32
+Balance Before: $10805.88
+Balance After: $10903.20
+Timestamp: 2025-12-03 10:43:59.711
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1054
+ATM ID: 1
+Type: DEPOSIT
+Amount: $424.50
+Balance Before: $10381.38
+Balance After: $10805.88
+Timestamp: 2025-12-03 10:43:59.711
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1056
+ATM ID: 2
+Type: DEPOSIT
+Amount: $248.62
+Balance Before: $10903.20
+Balance After: $11151.82
+Timestamp: 2025-12-03 10:43:59.721
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1057
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $486.08
+Balance Before: $11151.82
+Balance After: $10665.74
+Timestamp: 2025-12-03 10:43:59.722
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1058
+ATM ID: 4
+Type: DEPOSIT
+Amount: $266.77
+Balance Before: $10665.74
+Balance After: $10932.51
+Timestamp: 2025-12-03 10:43:59.722
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1059
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $189.48
+Balance Before: $10932.51
+Balance After: $10743.03
+Timestamp: 2025-12-03 10:43:59.722
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1060
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $284.77
+Balance Before: $10743.03
+Balance After: $10458.26
+Timestamp: 2025-12-03 10:43:59.732
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1062
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $314.49
+Balance Before: $10693.39
+Balance After: $10378.90
+Timestamp: 2025-12-03 10:43:59.732
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1063
+ATM ID: 1
+Type: DEPOSIT
+Amount: $348.55
+Balance Before: $10378.90
+Balance After: $10727.45
+Timestamp: 2025-12-03 10:43:59.732
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1061
+ATM ID: 4
+Type: DEPOSIT
+Amount: $235.13
+Balance Before: $10458.26
+Balance After: $10693.39
+Timestamp: 2025-12-03 10:43:59.732
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1064
+ATM ID: 2
+Type: DEPOSIT
+Amount: $184.67
+Balance Before: $10727.45
+Balance After: $10912.12
+Timestamp: 2025-12-03 10:43:59.743
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1066
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $266.36
+Balance Before: $10437.35
+Balance After: $10170.99
+Timestamp: 2025-12-03 10:43:59.743
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1065
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $474.77
+Balance Before: $10912.12
+Balance After: $10437.35
+Timestamp: 2025-12-03 10:43:59.743
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1067
+ATM ID: 4
+Type: DEPOSIT
+Amount: $324.68
+Balance Before: $10170.99
+Balance After: $10495.67
+Timestamp: 2025-12-03 10:43:59.743
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1068
+ATM ID: 2
+Type: DEPOSIT
+Amount: $80.70
+Balance Before: $10495.67
+Balance After: $10576.37
+Timestamp: 2025-12-03 10:43:59.753
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1069
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $299.22
+Balance Before: $10576.37
+Balance After: $10277.15
+Timestamp: 2025-12-03 10:43:59.753
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1071
+ATM ID: 4
+Type: DEPOSIT
+Amount: $97.05
+Balance Before: $10686.61
+Balance After: $10783.66
+Timestamp: 2025-12-03 10:43:59.754
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1070
+ATM ID: 3
+Type: DEPOSIT
+Amount: $409.46
+Balance Before: $10277.15
+Balance After: $10686.61
+Timestamp: 2025-12-03 10:43:59.754
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1072
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $230.31
+Balance Before: $10783.66
+Balance After: $10553.35
+Timestamp: 2025-12-03 10:43:59.764
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1073
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $374.61
+Balance Before: $10553.35
+Balance After: $10178.74
+Timestamp: 2025-12-03 10:43:59.764
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1075
+ATM ID: 3
+Type: DEPOSIT
+Amount: $91.26
+Balance Before: $10313.79
+Balance After: $10405.05
+Timestamp: 2025-12-03 10:43:59.764
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1074
+ATM ID: 4
+Type: DEPOSIT
+Amount: $135.05
+Balance Before: $10178.74
+Balance After: $10313.79
+Timestamp: 2025-12-03 10:43:59.764
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1076
+ATM ID: 1
+Type: DEPOSIT
+Amount: $267.94
+Balance Before: $10405.05
+Balance After: $10672.99
+Timestamp: 2025-12-03 10:43:59.775
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1077
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $443.83
+Balance Before: $10672.99
+Balance After: $10229.16
+Timestamp: 2025-12-03 10:43:59.775
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1078
+ATM ID: 3
+Type: DEPOSIT
+Amount: $132.84
+Balance Before: $10229.16
+Balance After: $10362.00
+Timestamp: 2025-12-03 10:43:59.775
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1079
+ATM ID: 2
+Type: DEPOSIT
+Amount: $414.45
+Balance Before: $10362.00
+Balance After: $10776.45
+Timestamp: 2025-12-03 10:43:59.775
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1080
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $153.79
+Balance Before: $10776.45
+Balance After: $10622.66
+Timestamp: 2025-12-03 10:43:59.785
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1081
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $313.78
+Balance Before: $10622.66
+Balance After: $10308.88
+Timestamp: 2025-12-03 10:43:59.785
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1082
+ATM ID: 4
+Type: DEPOSIT
+Amount: $325.20
+Balance Before: $10308.88
+Balance After: $10634.08
+Timestamp: 2025-12-03 10:43:59.785
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1083
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $376.09
+Balance Before: $10634.08
+Balance After: $10257.99
+Timestamp: 2025-12-03 10:43:59.786
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1084
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $144.51
+Balance Before: $10257.99
+Balance After: $10113.48
+Timestamp: 2025-12-03 10:43:59.796
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1085
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $259.04
+Balance Before: $10113.48
+Balance After: $9854.44
+Timestamp: 2025-12-03 10:43:59.796
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1086
+ATM ID: 4
+Type: DEPOSIT
+Amount: $302.75
+Balance Before: $9854.44
+Balance After: $10157.19
+Timestamp: 2025-12-03 10:43:59.796
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1087
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $144.87
+Balance Before: $10157.19
+Balance After: $10012.32
+Timestamp: 2025-12-03 10:43:59.796
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1088
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $434.94
+Balance Before: $10012.32
+Balance After: $9577.38
+Timestamp: 2025-12-03 10:43:59.806
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1091
+ATM ID: 4
+Type: DEPOSIT
+Amount: $401.33
+Balance Before: $10306.98
+Balance After: $10708.31
+Timestamp: 2025-12-03 10:43:59.807
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1090
+ATM ID: 2
+Type: DEPOSIT
+Amount: $302.93
+Balance Before: $10004.05
+Balance After: $10306.98
+Timestamp: 2025-12-03 10:43:59.807
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1089
+ATM ID: 3
+Type: DEPOSIT
+Amount: $426.67
+Balance Before: $9577.38
+Balance After: $10004.05
+Timestamp: 2025-12-03 10:43:59.807
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1092
+ATM ID: 1
+Type: DEPOSIT
+Amount: $80.35
+Balance Before: $10708.31
+Balance After: $10788.66
+Timestamp: 2025-12-03 10:43:59.817
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1093
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $489.86
+Balance Before: $10788.66
+Balance After: $10298.80
+Timestamp: 2025-12-03 10:43:59.817
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1094
+ATM ID: 2
+Type: DEPOSIT
+Amount: $111.67
+Balance Before: $10298.80
+Balance After: $10410.47
+Timestamp: 2025-12-03 10:43:59.818
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1095
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $360.77
+Balance Before: $10410.47
+Balance After: $10049.70
+Timestamp: 2025-12-03 10:43:59.818
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1096
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $411.20
+Balance Before: $10049.70
+Balance After: $9638.50
+Timestamp: 2025-12-03 10:43:59.828
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1098
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $237.77
+Balance Before: $9836.90
+Balance After: $9599.13
+Timestamp: 2025-12-03 10:43:59.828
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1097
+ATM ID: 4
+Type: DEPOSIT
+Amount: $198.40
+Balance Before: $9638.50
+Balance After: $9836.90
+Timestamp: 2025-12-03 10:43:59.828
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1099
+ATM ID: 3
+Type: DEPOSIT
+Amount: $438.53
+Balance Before: $9599.13
+Balance After: $10037.66
+Timestamp: 2025-12-03 10:43:59.829
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1100
+ATM ID: 2
+Type: DEPOSIT
+Amount: $155.80
+Balance Before: $10037.66
+Balance After: $10193.46
+Timestamp: 2025-12-03 10:43:59.838
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1102
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $464.33
+Balance Before: $9871.48
+Balance After: $9407.15
+Timestamp: 2025-12-03 10:43:59.838
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1101
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $321.98
+Balance Before: $10193.46
+Balance After: $9871.48
+Timestamp: 2025-12-03 10:43:59.839
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1103
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $305.17
+Balance Before: $9407.15
+Balance After: $9101.98
+Timestamp: 2025-12-03 10:43:59.839
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1104
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $304.80
+Balance Before: $9101.98
+Balance After: $8797.18
+Timestamp: 2025-12-03 10:43:59.849
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1105
+ATM ID: 4
+Type: DEPOSIT
+Amount: $87.51
+Balance Before: $8797.18
+Balance After: $8884.69
+Timestamp: 2025-12-03 10:43:59.849
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1107
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $334.69
+Balance Before: $8752.21
+Balance After: $8417.52
+Timestamp: 2025-12-03 10:43:59.849
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1106
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $132.48
+Balance Before: $8884.69
+Balance After: $8752.21
+Timestamp: 2025-12-03 10:43:59.849
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1108
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $416.03
+Balance Before: $8417.52
+Balance After: $8001.49
+Timestamp: 2025-12-03 10:43:59.860
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1109
+ATM ID: 1
+Type: DEPOSIT
+Amount: $77.65
+Balance Before: $8001.49
+Balance After: $8079.14
+Timestamp: 2025-12-03 10:43:59.860
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1110
+ATM ID: 3
+Type: DEPOSIT
+Amount: $293.13
+Balance Before: $8079.14
+Balance After: $8372.27
+Timestamp: 2025-12-03 10:43:59.860
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1111
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $416.37
+Balance Before: $8372.27
+Balance After: $7955.90
+Timestamp: 2025-12-03 10:43:59.860
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1112
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $109.73
+Balance Before: $7955.90
+Balance After: $7846.17
+Timestamp: 2025-12-03 10:43:59.871
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1114
+ATM ID: 3
+Type: DEPOSIT
+Amount: $442.74
+Balance Before: $7460.36
+Balance After: $7903.10
+Timestamp: 2025-12-03 10:43:59.871
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1115
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $156.50
+Balance Before: $7903.10
+Balance After: $7746.60
+Timestamp: 2025-12-03 10:43:59.871
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1113
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $385.81
+Balance Before: $7846.17
+Balance After: $7460.36
+Timestamp: 2025-12-03 10:43:59.871
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1116
+ATM ID: 2
+Type: DEPOSIT
+Amount: $282.42
+Balance Before: $7746.60
+Balance After: $8029.02
+Timestamp: 2025-12-03 10:43:59.881
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1117
+ATM ID: 4
+Type: DEPOSIT
+Amount: $424.79
+Balance Before: $8029.02
+Balance After: $8453.81
+Timestamp: 2025-12-03 10:43:59.881
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1118
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $335.20
+Balance Before: $8453.81
+Balance After: $8118.61
+Timestamp: 2025-12-03 10:43:59.881
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1119
+ATM ID: 1
+Type: DEPOSIT
+Amount: $364.83
+Balance Before: $8118.61
+Balance After: $8483.44
+Timestamp: 2025-12-03 10:43:59.881
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1120
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $171.68
+Balance Before: $8483.44
+Balance After: $8311.76
+Timestamp: 2025-12-03 10:43:59.892
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1121
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $228.26
+Balance Before: $8311.76
+Balance After: $8083.50
+Timestamp: 2025-12-03 10:43:59.892
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1122
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $79.33
+Balance Before: $8083.50
+Balance After: $8004.17
+Timestamp: 2025-12-03 10:43:59.892
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1123
+ATM ID: 4
+Type: DEPOSIT
+Amount: $138.68
+Balance Before: $8004.17
+Balance After: $8142.85
+Timestamp: 2025-12-03 10:43:59.892
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1124
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $83.67
+Balance Before: $8142.85
+Balance After: $8059.18
+Timestamp: 2025-12-03 10:43:59.903
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1126
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $299.93
+Balance Before: $7648.28
+Balance After: $7348.35
+Timestamp: 2025-12-03 10:43:59.903
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1125
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $410.90
+Balance Before: $8059.18
+Balance After: $7648.28
+Timestamp: 2025-12-03 10:43:59.903
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1127
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $169.83
+Balance Before: $7348.35
+Balance After: $7178.52
+Timestamp: 2025-12-03 10:43:59.903
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1128
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $213.57
+Balance Before: $7178.52
+Balance After: $6964.95
+Timestamp: 2025-12-03 10:43:59.913
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1129
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $399.40
+Balance Before: $6964.95
+Balance After: $6565.55
+Timestamp: 2025-12-03 10:43:59.914
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1130
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $353.67
+Balance Before: $6565.55
+Balance After: $6211.88
+Timestamp: 2025-12-03 10:43:59.913
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1131
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $440.75
+Balance Before: $6211.88
+Balance After: $5771.13
+Timestamp: 2025-12-03 10:43:59.915
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1132
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $351.76
+Balance Before: $5771.13
+Balance After: $5419.37
+Timestamp: 2025-12-03 10:43:59.924
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1133
+ATM ID: 2
+Type: DEPOSIT
+Amount: $374.30
+Balance Before: $5419.37
+Balance After: $5793.67
+Timestamp: 2025-12-03 10:43:59.924
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1134
+ATM ID: 1
+Type: DEPOSIT
+Amount: $233.47
+Balance Before: $5793.67
+Balance After: $6027.14
+Timestamp: 2025-12-03 10:43:59.925
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1135
+ATM ID: 4
+Type: DEPOSIT
+Amount: $407.63
+Balance Before: $6027.14
+Balance After: $6434.77
+Timestamp: 2025-12-03 10:43:59.925
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1136
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $255.15
+Balance Before: $6434.77
+Balance After: $6179.62
+Timestamp: 2025-12-03 10:43:59.935
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1137
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $479.05
+Balance Before: $6179.62
+Balance After: $5700.57
+Timestamp: 2025-12-03 10:43:59.935
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1138
+ATM ID: 1
+Type: DEPOSIT
+Amount: $471.03
+Balance Before: $5700.57
+Balance After: $6171.60
+Timestamp: 2025-12-03 10:43:59.935
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1139
+ATM ID: 4
+Type: DEPOSIT
+Amount: $252.70
+Balance Before: $6171.60
+Balance After: $6424.30
+Timestamp: 2025-12-03 10:43:59.935
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1140
+ATM ID: 3
+Type: DEPOSIT
+Amount: $367.51
+Balance Before: $6424.30
+Balance After: $6791.81
+Timestamp: 2025-12-03 10:43:59.945
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1141
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $287.19
+Balance Before: $6791.81
+Balance After: $6504.62
+Timestamp: 2025-12-03 10:43:59.945
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1142
+ATM ID: 2
+Type: DEPOSIT
+Amount: $300.24
+Balance Before: $6504.62
+Balance After: $6804.86
+Timestamp: 2025-12-03 10:43:59.945
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1143
+ATM ID: 4
+Type: DEPOSIT
+Amount: $493.78
+Balance Before: $6804.86
+Balance After: $7298.64
+Timestamp: 2025-12-03 10:43:59.945
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1144
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $220.61
+Balance Before: $7298.64
+Balance After: $7078.03
+Timestamp: 2025-12-03 10:43:59.955
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1145
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $74.87
+Balance Before: $7078.03
+Balance After: $7003.16
+Timestamp: 2025-12-03 10:43:59.956
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1146
+ATM ID: 2
+Type: DEPOSIT
+Amount: $277.42
+Balance Before: $7003.16
+Balance After: $7280.58
+Timestamp: 2025-12-03 10:43:59.956
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1147
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $479.85
+Balance Before: $7280.58
+Balance After: $6800.73
+Timestamp: 2025-12-03 10:43:59.956
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1148
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $394.05
+Balance Before: $6800.73
+Balance After: $6406.68
+Timestamp: 2025-12-03 10:43:59.966
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1150
+ATM ID: 2
+Type: DEPOSIT
+Amount: $387.16
+Balance Before: $6117.54
+Balance After: $6504.70
+Timestamp: 2025-12-03 10:43:59.966
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1149
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $289.14
+Balance Before: $6406.68
+Balance After: $6117.54
+Timestamp: 2025-12-03 10:43:59.966
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1151
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $370.54
+Balance Before: $6504.70
+Balance After: $6134.16
+Timestamp: 2025-12-03 10:43:59.966
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1152
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $101.15
+Balance Before: $6134.16
+Balance After: $6033.01
+Timestamp: 2025-12-03 10:43:59.977
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1153
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $307.10
+Balance Before: $6033.01
+Balance After: $5725.91
+Timestamp: 2025-12-03 10:43:59.977
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1154
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $339.33
+Balance Before: $5725.91
+Balance After: $5386.58
+Timestamp: 2025-12-03 10:43:59.978
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1155
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $188.44
+Balance Before: $5386.58
+Balance After: $5198.14
+Timestamp: 2025-12-03 10:43:59.978
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1156
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $84.63
+Balance Before: $5198.14
+Balance After: $5113.51
+Timestamp: 2025-12-03 10:43:59.988
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1159
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $318.80
+Balance Before: $5659.88
+Balance After: $5341.08
+Timestamp: 2025-12-03 10:43:59.988
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1158
+ATM ID: 3
+Type: DEPOSIT
+Amount: $387.18
+Balance Before: $5272.70
+Balance After: $5659.88
+Timestamp: 2025-12-03 10:43:59.988
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1157
+ATM ID: 4
+Type: DEPOSIT
+Amount: $159.19
+Balance Before: $5113.51
+Balance After: $5272.70
+Timestamp: 2025-12-03 10:43:59.988
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1160
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $363.02
+Balance Before: $5341.08
+Balance After: $4978.06
+Timestamp: 2025-12-03 10:43:59.999
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1161
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $271.01
+Balance Before: $4978.06
+Balance After: $4707.05
+Timestamp: 2025-12-03 10:43:59.999
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1163
+ATM ID: 4
+Type: DEPOSIT
+Amount: $346.19
+Balance Before: $4918.97
+Balance After: $5265.16
+Timestamp: 2025-12-03 10:43:59.999
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1162
+ATM ID: 3
+Type: DEPOSIT
+Amount: $211.92
+Balance Before: $4707.05
+Balance After: $4918.97
+Timestamp: 2025-12-03 10:43:59.999
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1164
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $194.92
+Balance Before: $5265.16
+Balance After: $5070.24
+Timestamp: 2025-12-03 10:44:00.009
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1166
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $87.51
+Balance Before: $4839.07
+Balance After: $4751.56
+Timestamp: 2025-12-03 10:44:00.010
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1167
+ATM ID: 3
+Type: DEPOSIT
+Amount: $69.06
+Balance Before: $4751.56
+Balance After: $4820.62
+Timestamp: 2025-12-03 10:44:00.010
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1165
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $231.17
+Balance Before: $5070.24
+Balance After: $4839.07
+Timestamp: 2025-12-03 10:44:00.010
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1168
+ATM ID: 1
+Type: DEPOSIT
+Amount: $232.46
+Balance Before: $4820.62
+Balance After: $5053.08
+Timestamp: 2025-12-03 10:44:00.020
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1169
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $165.58
+Balance Before: $5053.08
+Balance After: $4887.50
+Timestamp: 2025-12-03 10:44:00.020
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1170
+ATM ID: 3
+Type: DEPOSIT
+Amount: $461.63
+Balance Before: $4887.50
+Balance After: $5349.13
+Timestamp: 2025-12-03 10:44:00.020
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1171
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $162.70
+Balance Before: $5349.13
+Balance After: $5186.43
+Timestamp: 2025-12-03 10:44:00.021
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1172
+ATM ID: 1
+Type: DEPOSIT
+Amount: $76.14
+Balance Before: $5186.43
+Balance After: $5262.57
+Timestamp: 2025-12-03 10:44:00.031
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1173
+ATM ID: 4
+Type: DEPOSIT
+Amount: $307.73
+Balance Before: $5262.57
+Balance After: $5570.30
+Timestamp: 2025-12-03 10:44:00.031
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1174
+ATM ID: 3
+Type: DEPOSIT
+Amount: $87.91
+Balance Before: $5570.30
+Balance After: $5658.21
+Timestamp: 2025-12-03 10:44:00.031
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1175
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $370.33
+Balance Before: $5658.21
+Balance After: $5287.88
+Timestamp: 2025-12-03 10:44:00.031
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1176
+ATM ID: 3
+Type: DEPOSIT
+Amount: $328.62
+Balance Before: $5287.88
+Balance After: $5616.50
+Timestamp: 2025-12-03 10:44:00.041
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1179
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $488.19
+Balance Before: $4877.14
+Balance After: $4388.95
+Timestamp: 2025-12-03 10:44:00.041
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1177
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $297.34
+Balance Before: $5616.50
+Balance After: $5319.16
+Timestamp: 2025-12-03 10:44:00.041
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1178
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $442.02
+Balance Before: $5319.16
+Balance After: $4877.14
+Timestamp: 2025-12-03 10:44:00.041
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1180
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $235.92
+Balance Before: $4388.95
+Balance After: $4153.03
+Timestamp: 2025-12-03 10:44:00.052
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1181
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $432.89
+Balance Before: $4153.03
+Balance After: $3720.14
+Timestamp: 2025-12-03 10:44:00.052
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1182
+ATM ID: 2
+Type: DEPOSIT
+Amount: $213.91
+Balance Before: $3720.14
+Balance After: $3934.05
+Timestamp: 2025-12-03 10:44:00.052
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1183
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $67.98
+Balance Before: $3934.05
+Balance After: $3866.07
+Timestamp: 2025-12-03 10:44:00.052
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1184
+ATM ID: 3
+Type: DEPOSIT
+Amount: $76.13
+Balance Before: $3866.07
+Balance After: $3942.20
+Timestamp: 2025-12-03 10:44:00.062
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1185
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $471.01
+Balance Before: $3942.20
+Balance After: $3471.19
+Timestamp: 2025-12-03 10:44:00.062
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1186
+ATM ID: 2
+Type: DEPOSIT
+Amount: $136.72
+Balance Before: $3471.19
+Balance After: $3607.91
+Timestamp: 2025-12-03 10:44:00.062
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1187
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $69.47
+Balance Before: $3607.91
+Balance After: $3538.44
+Timestamp: 2025-12-03 10:44:00.062
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1188
+ATM ID: 3
+Type: DEPOSIT
+Amount: $160.38
+Balance Before: $3538.44
+Balance After: $3698.82
+Timestamp: 2025-12-03 10:44:00.073
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1189
+ATM ID: 1
+Type: WITHDRAWAL
+Amount: $195.12
+Balance Before: $3698.82
+Balance After: $3503.70
+Timestamp: 2025-12-03 10:44:00.073
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1191
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $330.30
+Balance Before: $3775.53
+Balance After: $3445.23
+Timestamp: 2025-12-03 10:44:00.073
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1190
+ATM ID: 2
+Type: DEPOSIT
+Amount: $271.83
+Balance Before: $3503.70
+Balance After: $3775.53
+Timestamp: 2025-12-03 10:44:00.073
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1192
+ATM ID: 3
+Type: DEPOSIT
+Amount: $136.12
+Balance Before: $3445.23
+Balance After: $3581.35
+Timestamp: 2025-12-03 10:44:00.084
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1193
+ATM ID: 1
+Type: DEPOSIT
+Amount: $113.48
+Balance Before: $3581.35
+Balance After: $3694.83
+Timestamp: 2025-12-03 10:44:00.084
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1194
+ATM ID: 2
+Type: DEPOSIT
+Amount: $151.78
+Balance Before: $3694.83
+Balance After: $3846.61
+Timestamp: 2025-12-03 10:44:00.084
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1195
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $216.44
+Balance Before: $3846.61
+Balance After: $3630.17
+Timestamp: 2025-12-03 10:44:00.084
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1196
+ATM ID: 1
+Type: DEPOSIT
+Amount: $270.23
+Balance Before: $3630.17
+Balance After: $3900.40
+Timestamp: 2025-12-03 10:44:00.094
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1198
+ATM ID: 4
+Type: WITHDRAWAL
+Amount: $419.66
+Balance Before: $3456.24
+Balance After: $3036.58
+Timestamp: 2025-12-03 10:44:00.095
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1197
+ATM ID: 2
+Type: WITHDRAWAL
+Amount: $444.16
+Balance Before: $3900.40
+Balance After: $3456.24
+Timestamp: 2025-12-03 10:44:00.094
+----------------------------------------
+
+----------------------------------------
+Transaction ID: 1199
+ATM ID: 3
+Type: WITHDRAWAL
+Amount: $277.06
+Balance Before: $3036.58
+Balance After: $2759.52
+Timestamp: 2025-12-03 10:44:00.094
+----------------------------------------
+

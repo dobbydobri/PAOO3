@@ -60,13 +60,13 @@ if [ -f "app.log" ]; then
     echo ""
 fi
 
-if [ -f "output_unsafe.txt" ]; then
-    echo -e "${GREEN}output_unsafe.txt${NC} (WITHOUT mutex)"
+if [ -f "bank_unsafe.log" ]; then
+    echo -e "${GREEN}bank_unsafe.log${NC} (WITHOUT mutex)"
     echo ""
 fi
 
-if [ -f "output_safe.txt" ]; then
-    echo -e "${GREEN}output_safe.txt${NC} (WITH mutex)"
+if [ -f "bank_safe.log" ]; then
+    echo -e "${GREEN}bank_safe.log${NC} (WITH mutex)"
     echo ""
 fi
 
